@@ -6,6 +6,7 @@ $VERBOSE = nil
 # from the version of the game that you release to players.
 if !$DEBUG && File.file?("Game.rxproj")
   $DEBUG = true
+  $show_intro = true   # Only playtesting from RPG Maker XP skips the title screen
   $stdout = File.open(File::NULL, "w")   # There is no console window to write to
 end
 Font.default_shadow = false if Font.respond_to?(:default_shadow)

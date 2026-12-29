@@ -13,7 +13,7 @@ It is based on Pokémon Essentials v21.1, with the v21.1 Hotfixes (1.0.9) alread
 
 ## Testing and releasing
 
-- Debug Mode is on while `Game.rxproj` is in the game's folder, even when opening `Game.exe` directly. Delete that file (and the `PBS` folder) from the version of a game that is released to players.
+- Debug Mode is on while `Game.rxproj` is in the game's folder, even when opening `Game.exe` directly. The splash screens and the title screen are only skipped when playtesting from RPG Maker XP. Delete that file (and the `PBS` folder) from the version of a game that is released to players.
 - All the outdoor maps are connected. Johto and Kanto are linked by the Magnet Train (Goldenrod City - Saffron City) and by surfing east from New Bark Town.
 
 ## Credits
