@@ -1,0 +1,29 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[0]
+StartMoney = 3000
+StartItemStorage = POTION
+Home = 3,7,5,8
+StorageCreator = Bill
+WildBattleBGM = Battle - Johto Wild
+TrainerBattleBGM = Battle - Johto Trainer
+WildVictoryBGM = Victory - Wild
+TrainerVictoryBGM = Victory - Trainer
+SurfBGM = Surfing
+BicycleBGM = Bicycle
+#-------------------------------
+[1]
+TrainerType = POKEMONTRAINER_Ethan
+WalkCharset = trainer_POKEMONTRAINER_Ethan
+CycleCharset = boy_bike
+SurfCharset = player_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = boy_fish_offset
+#-------------------------------
+[2]
+TrainerType = POKEMONTRAINER_Kris
+WalkCharset = trainer_POKEMONTRAINER_Kris
+CycleCharset = girl_bike
+SurfCharset = player_surf
+FishCharset = girl_fish_offset
+SurfFishCharset = girl_fish_offset

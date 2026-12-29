@@ -1,0 +1,627 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[002] # New Bark Town
+Water,2
+    60,TENTACOOL,20
+    30,TENTACOOL,15
+    10,TENTACRUEL,20
+OldRod
+    85,MAGIKARP,10
+    15,TENTACOOL,10
+GoodRod
+    35,MAGIKARP,20
+    35,TENTACOOL,20
+    20,CHINCHOU,20
+    10,SHELLDER,20
+SuperRod
+    40,CHINCHOU,40
+    30,SHELLDER,40
+    20,TENTACRUEL,40
+    10,LANTURN,40
+#-------------------------------
+[008] # Route 29
+LandMorning,21
+    30,PIDGEY,2
+    30,SENTRET,2
+    20,PIDGEY,3
+    10,SENTRET,3
+    5,RATTATA,2
+    5,HOPPIP,3
+LandDay,21
+    30,PIDGEY,2
+    30,SENTRET,2
+    20,PIDGEY,3
+    10,SENTRET,3
+    5,RATTATA,2
+    5,HOPPIP,3
+LandNight,21
+    30,HOOTHOOT,2
+    35,RATTATA,2
+    25,HOOTHOOT,3
+    10,RATTATA,3
+HeadbuttLow
+    50,HOOTHOOT,10
+    20,EXEGGCUTE,10
+    15,SPINARAK,10
+    15,LEDYBA,10
+HeadbuttHigh
+    50,HOOTHOOT,10
+    30,PINECO,10
+    20,EXEGGCUTE,10
+#-------------------------------
+[010] # Goldenrod City
+OldRod
+    85,MAGIKARP,10
+    15,TENTACOOL,10
+GoodRod
+    35,MAGIKARP,20
+    35,TENTACOOL,20
+    20,CHINCHOU,20
+    10,SHELLDER,20
+SuperRod
+    40,CHINCHOU,40
+    30,SHELLDER,40
+    20,TENTACRUEL,40
+    10,LANTURN,40
+#-------------------------------
+[029] # Ilex Forest
+LandMorning,21
+    30,CATERPIE,5
+    30,WEEDLE,5
+    20,METAPOD,7
+    10,KAKUNA,7
+    5,PIDGEY,7
+    5,PARAS,6
+LandDay,21
+    30,CATERPIE,5
+    30,WEEDLE,5
+    20,METAPOD,7
+    10,KAKUNA,7
+    5,PIDGEY,7
+    5,PARAS,6
+LandNight,21
+    30,ODDISH,5
+    30,VENONAT,5
+    20,ODDISH,7
+    10,PSYDUCK,7
+    5,HOOTHOOT,7
+    5,PARAS,6
+Water,2
+    60,PSYDUCK,15
+    30,PSYDUCK,10
+    10,GOLDUCK,15
+OldRod
+    85,MAGIKARP,10
+    15,POLIWAG,10
+GoodRod
+    35,MAGIKARP,20
+    65,POLIWAG,20
+SuperRod
+    80,POLIWAG,40
+    20,MAGIKARP,40
+HeadbuttLow
+    50,HOOTHOOT,10
+    30,PINECO,10
+    10,NOCTOWL,10
+    5,BUTTERFREE,10
+    5,BEEDRILL,10
+HeadbuttHigh
+    60,HOOTHOOT,10
+    15,CATERPIE,10
+    15,WEEDLE,10
+    5,METAPOD,10
+    5,KAKUNA,10
+#-------------------------------
+[037] # National Park
+LandMorning,21
+    30,NIDORANmA,12
+    30,NIDORANfE,12
+    20,LEDYBA,14
+    10,PIDGEY,13
+    5,CATERPIE,10
+    5,WEEDLE,10
+LandDay,21
+    30,NIDORANfE,12
+    30,NIDORANmA,12
+    20,SUNKERN,14
+    10,PIDGEY,13
+    5,CATERPIE,10
+    5,WEEDLE,10
+LandNight,21
+    30,PSYDUCK,12
+    30,HOOTHOOT,13
+    20,SPINARAK,14
+    10,HOOTHOOT,15
+    5,VENONAT,10
+    5,VENONAT,12
+BugContest,21
+    20,CATERPIE,7,18
+    20,WEEDLE,7,18
+    10,METAPOD,9,18
+    10,KAKUNA,9,18
+    5,BUTTERFREE,12,15
+    5,BEEDRILL,12,15
+    10,VENONAT,10,16
+    10,PARAS,10,17
+    5,SCYTHER,13,14
+    5,PINSIR,13,14
+#-------------------------------
+[040] # Route 30
+LandMorning,21
+    30,LEDYBA,3
+    30,CATERPIE,3
+    20,CATERPIE,4
+    10,PIDGEY,4
+    5,WEEDLE,3
+    5,HOPPIP,4
+LandDay,21
+    30,PIDGEY,3
+    30,CATERPIE,3
+    20,CATERPIE,4
+    10,PIDGEY,4
+    5,WEEDLE,3
+    5,HOPPIP,4
+LandNight,21
+    30,SPINARAK,3
+    30,HOOTHOOT,3
+    20,POLIWAG,4
+    15,HOOTHOOT,4
+    5,ZUBAT,3
+Water,2
+    60,POLIWAG,20
+    30,POLIWAG,15
+    10,POLIWHIRL,20
+OldRod
+    85,MAGIKARP,10
+    15,POLIWAG,10
+GoodRod
+    35,MAGIKARP,20
+    65,POLIWAG,20
+SuperRod
+    80,POLIWAG,40
+    20,MAGIKARP,40
+HeadbuttLow
+    50,HOOTHOOT,10
+    20,EXEGGCUTE,10
+    15,SPINARAK,10
+    15,LEDYBA,10
+HeadbuttHigh
+    50,HOOTHOOT,10
+    30,PINECO,10
+    20,EXEGGCUTE,10
+#-------------------------------
+[041] # Ice Path
+CaveMorning,5
+    30,SWINUB,21
+    30,ZUBAT,22
+    25,GOLBAT,22
+    10,SWINUB,23
+    5,GOLBAT,24
+CaveDay,5
+    30,SWINUB,21
+    30,ZUBAT,22
+    25,GOLBAT,22
+    10,SWINUB,23
+    5,GOLBAT,24
+CaveNight,5
+    30,DELIBIRD,21
+    30,ZUBAT,22
+    25,GOLBAT,22
+    10,DELIBIRD,23
+    5,GOLBAT,24
+#-------------------------------
+[042] # Route 31
+LandMorning,21
+    30,LEDYBA,4
+    30,CATERPIE,4
+    20,BELLSPROUT,5
+    10,PIDGEY,5
+    5,WEEDLE,4
+    5,HOPPIP,5
+LandDay,21
+    30,PIDGEY,4
+    30,CATERPIE,4
+    20,BELLSPROUT,5
+    10,PIDGEY,5
+    5,WEEDLE,4
+    5,HOPPIP,5
+LandNight,21
+    30,SPINARAK,4
+    30,POLIWAG,4
+    20,BELLSPROUT,5
+    10,HOOTHOOT,5
+    5,ZUBAT,4
+    5,GASTLY,5
+Water,2
+    60,POLIWAG,20
+    30,POLIWAG,15
+    10,POLIWHIRL,20
+OldRod
+    85,MAGIKARP,10
+    15,POLIWAG,10
+GoodRod
+    35,MAGIKARP,20
+    65,POLIWAG,20
+SuperRod
+    80,POLIWAG,40
+    20,MAGIKARP,40
+HeadbuttLow
+    50,HOOTHOOT,10
+    20,EXEGGCUTE,10
+    15,SPINARAK,10
+    15,LEDYBA,10
+HeadbuttHigh
+    50,HOOTHOOT,10
+    30,PINECO,10
+    20,EXEGGCUTE,10
+#-------------------------------
+[043] # Union Cave
+CaveMorning,5
+    30,GEODUDE,6
+    30,SANDSHREW,6
+    20,ZUBAT,5
+    10,RATTATA,4
+    5,ZUBAT,7
+    5,ONIX,6
+CaveDay,5
+    30,GEODUDE,6
+    30,SANDSHREW,6
+    20,ZUBAT,5
+    10,RATTATA,4
+    5,ZUBAT,7
+    5,ONIX,6
+CaveNight,5
+    30,GEODUDE,6
+    30,RATTATA,6
+    20,WOOPER,5
+    10,RATTATA,4
+    5,ZUBAT,7
+    5,ONIX,6
+Water,2
+    60,WOOPER,15
+    30,QUAGSIRE,20
+    10,QUAGSIRE,15
+OldRod
+    85,MAGIKARP,10
+    15,GOLDEEN,10
+GoodRod
+    35,MAGIKARP,20
+    65,GOLDEEN,20
+SuperRod
+    70,GOLDEEN,40
+    20,MAGIKARP,40
+    10,SEAKING,40
+#-------------------------------
+[044] # Union Cave
+CaveMorning,5
+    30,GEODUDE,8
+    30,ZUBAT,6
+    20,ZUBAT,8
+    10,ONIX,8
+    5,RATTATA,6
+    5,RATTATA,8
+CaveDay,5
+    30,GEODUDE,8
+    30,ZUBAT,6
+    20,ZUBAT,8
+    10,ONIX,8
+    5,RATTATA,6
+    5,RATTATA,8
+CaveNight,5
+    30,GEODUDE,8
+    30,ZUBAT,6
+    20,WOOPER,8
+    10,ONIX,8
+    5,RATTATA,6
+    5,RATTATA,8
+Water,2
+    60,WOOPER,15
+    30,QUAGSIRE,20
+    10,QUAGSIRE,15
+OldRod
+    85,MAGIKARP,10
+    15,GOLDEEN,10
+GoodRod
+    35,MAGIKARP,20
+    65,GOLDEEN,20
+SuperRod
+    70,GOLDEEN,40
+    20,MAGIKARP,40
+    10,SEAKING,40
+#-------------------------------
+[045] # Dungeon
+CaveMorning,5
+    50,ZUBAT,22
+    30,GOLBAT,22
+    10,RATICATE,21
+    5,GEODUDE,20
+    5,ONIX,23
+CaveDay,5
+    50,ZUBAT,22
+    30,GOLBAT,22
+    10,RATICATE,21
+    5,GEODUDE,20
+    5,ONIX,23
+CaveNight,5
+    30,ZUBAT,22
+    30,GOLBAT,22
+    20,QUAGSIRE,22
+    10,RATICATE,21
+    5,GEODUDE,20
+    5,ONIX,23
+Water,2
+    60,TENTACOOL,15
+    30,QUAGSIRE,20
+    10,TENTACRUEL,20
+OldRod
+    85,MAGIKARP,10
+    15,GOLDEEN,10
+GoodRod
+    35,MAGIKARP,20
+    65,GOLDEEN,20
+SuperRod
+    70,GOLDEEN,40
+    20,MAGIKARP,40
+    10,SEAKING,40
+#-------------------------------
+[046] # Route 28
+LandMorning,21
+    30,TANGELA,39
+    30,PONYTA,40
+    20,RAPIDASH,40
+    10,ARBOK,42
+    5,DODUO,41
+    5,DODRIO,43
+LandDay,21
+    30,TANGELA,39
+    30,PONYTA,40
+    20,RAPIDASH,40
+    10,ARBOK,42
+    5,DODUO,41
+    5,DODRIO,43
+LandNight,21
+    30,TANGELA,39
+    40,POLIWHIRL,40
+    20,GOLBAT,40
+    10,GOLBAT,42
+Water,2
+    60,POLIWAG,40
+    30,POLIWAG,35
+    10,POLIWHIRL,40
+OldRod
+    85,MAGIKARP,10
+    15,POLIWAG,10
+GoodRod
+    35,MAGIKARP,20
+    65,POLIWAG,20
+SuperRod
+    80,POLIWAG,40
+    20,MAGIKARP,40
+#-------------------------------
+[047] # Underwater
+Water,2
+    60,TENTACOOL,20,24
+    30,CHINCHOU,20,24
+    10,CORSOLA,20,24
+#-------------------------------
+[048] # Verd Falls
+Cave,5
+    30,ZUBAT,22
+    30,RATICATE,22
+    20,GOLBAT,24
+    10,SLOWPOKE,21
+    5,RATTATA,20
+    5,SLOWPOKE,23
+Water,2
+    60,GOLDEEN,20
+    30,SLOWPOKE,20
+    10,SEAKING,20
+OldRod
+    85,MAGIKARP,10
+    15,GOLDEEN,10
+GoodRod
+    35,MAGIKARP,20
+    65,GOLDEEN,20
+SuperRod
+    70,GOLDEEN,40
+    20,MAGIKARP,40
+    10,SEAKING,40
+#-------------------------------
+[073] # Route 24
+LandMorning,21
+    30,CATERPIE,8
+    30,CATERPIE,10
+    20,METAPOD,12
+    10,ABRA,12
+    5,BELLSPROUT,10
+    5,BUTTERFREE,14
+LandDay,21
+    30,CATERPIE,8
+    30,SUNKERN,12
+    20,CATERPIE,10
+    10,ABRA,12
+    5,BELLSPROUT,10
+    5,BUTTERFREE,14
+LandNight,21
+    30,VENONAT,10
+    30,ODDISH,10
+    20,ODDISH,12
+    10,ABRA,12
+    5,BELLSPROUT,10
+    5,GLOOM,14
+Water,2
+    60,GOLDEEN,10
+    30,GOLDEEN,5
+    10,SEAKING,10
+OldRod
+    85,MAGIKARP,10
+    15,GOLDEEN,10
+GoodRod
+    35,MAGIKARP,20
+    65,GOLDEEN,20
+SuperRod
+    70,GOLDEEN,40
+    20,MAGIKARP,40
+    10,SEAKING,40
+#-------------------------------
+[076] # Route 25
+LandMorning,21
+    30,CATERPIE,10
+    30,PIDGEY,10
+    20,PIDGEOTTO,12
+    10,METAPOD,12
+    5,BELLSPROUT,10
+    5,BUTTERFREE,14
+LandDay,21
+    30,CATERPIE,10
+    30,PIDGEY,10
+    20,PIDGEOTTO,12
+    10,METAPOD,12
+    5,BELLSPROUT,10
+    5,BUTTERFREE,14
+LandNight,21
+    30,ODDISH,10
+    30,HOOTHOOT,10
+    20,VENONAT,10
+    10,NOCTOWL,12
+    5,BELLSPROUT,10
+    5,NOCTOWL,14
+Water,2
+    60,GOLDEEN,10
+    30,GOLDEEN,5
+    10,SEAKING,10
+OldRod
+    85,MAGIKARP,10
+    15,GOLDEEN,10
+GoodRod
+    35,MAGIKARP,20
+    65,GOLDEEN,20
+SuperRod
+    70,GOLDEEN,40
+    20,MAGIKARP,40
+    10,SEAKING,40
+#-------------------------------
+[077] # Route 26
+LandMorning,21
+    30,DODUO,28
+    30,SANDSLASH,28
+    20,PONYTA,32
+    10,RATICATE,30
+    5,DODUO,30
+    5,ARBOK,30
+LandDay,21
+    30,DODUO,28
+    30,SANDSLASH,28
+    20,PONYTA,32
+    10,RATICATE,30
+    5,DODUO,30
+    5,ARBOK,30
+LandNight,21
+    30,NOCTOWL,28
+    30,RATICATE,28
+    20,NOCTOWL,32
+    10,RATICATE,30
+    10,QUAGSIRE,30
+Water,2
+    60,TENTACOOL,30
+    30,TENTACOOL,25
+    10,TENTACRUEL,30
+OldRod
+    85,MAGIKARP,10
+    15,TENTACOOL,10
+GoodRod
+    35,MAGIKARP,20
+    35,TENTACOOL,20
+    20,CHINCHOU,20
+    10,SHELLDER,20
+SuperRod
+    40,CHINCHOU,40
+    30,SHELLDER,40
+    20,TENTACRUEL,40
+    10,LANTURN,40
+HeadbuttLow
+    65,HOOTHOOT,10
+    20,EXEGGCUTE,10
+    15,EKANS,10
+HeadbuttHigh
+    50,HOOTHOOT,10
+    30,PINECO,10
+    20,EXEGGCUTE,10
+#-------------------------------
+[080] # Vermilion City
+Water,2
+    60,TENTACOOL,35
+    30,TENTACOOL,30
+    10,TENTACRUEL,35
+OldRod
+    85,MAGIKARP,10
+    15,TENTACOOL,10
+GoodRod
+    35,MAGIKARP,20
+    35,TENTACOOL,20
+    20,CHINCHOU,20
+    10,SHELLDER,20
+SuperRod
+    40,CHINCHOU,40
+    30,SHELLDER,40
+    20,TENTACRUEL,40
+    10,LANTURN,40
+#-------------------------------
+[087] # Route 27
+LandMorning,21
+    30,DODUO,28
+    30,ARBOK,28
+    20,RATICATE,30
+    10,DODUO,30
+    5,PONYTA,32
+    5,DODRIO,30
+LandDay,21
+    30,DODUO,28
+    30,ARBOK,28
+    20,RATICATE,30
+    10,DODUO,30
+    5,PONYTA,32
+    5,DODRIO,30
+LandNight,21
+    30,QUAGSIRE,28
+    30,NOCTOWL,28
+    20,RATICATE,30
+    10,QUAGSIRE,30
+    10,NOCTOWL,32
+Water,2
+    60,TENTACOOL,20
+    30,TENTACOOL,15
+    10,TENTACRUEL,20
+OldRod
+    85,MAGIKARP,10
+    15,TENTACOOL,10
+GoodRod
+    35,MAGIKARP,20
+    35,TENTACOOL,20
+    20,CHINCHOU,20
+    10,SHELLDER,20
+SuperRod
+    40,CHINCHOU,40
+    30,SHELLDER,40
+    20,TENTACRUEL,40
+    10,LANTURN,40
+HeadbuttLow
+    65,HOOTHOOT,10
+    20,EXEGGCUTE,10
+    15,EKANS,10
+HeadbuttHigh
+    50,HOOTHOOT,10
+    30,PINECO,10
+    20,EXEGGCUTE,10
+#-------------------------------
+[085] # Safari Zone
+Land,21
+    20,NIDORANfE,22,24
+    20,NIDORANmA,22,24
+    20,EXEGGCUTE,24,25
+    15,RHYHORN,25
+    10,VENONAT,22,24
+    5,PARASECT,25
+    5,KANGASKHAN,28
+    4,TAUROS,28
+    1,CHANSEY,26

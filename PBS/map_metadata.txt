@@ -1,0 +1,467 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[001]   # Intro
+Name = Intro
+#-------------------------------
+[002]   # New Bark Town
+Name = New Bark Town
+Outdoor = true
+ShowArea = true
+MapPosition = 0,16,9
+#-------------------------------
+[003]   # \PN's House
+Name = \PN's House
+HealingSpot = 2,15,8
+MapPosition = 0,16,9
+#-------------------------------
+[004]   # \PN's Room
+Name = \PN's Room
+MapPosition = 0,16,9
+#-------------------------------
+[005]   # House 1
+Name = House 1
+MapPosition = 0,16,9
+#-------------------------------
+[006]   # House 2
+Name = House 2
+MapPosition = 0,16,9
+#-------------------------------
+[007]   # Elm's Pokémon Lab
+Name = Elm's Pokémon Lab
+MapPosition = 0,16,9
+#-------------------------------
+[008]   # Route 29
+Name = Route 29
+Outdoor = true
+ShowArea = true
+MapPosition = 0,15,9
+#-------------------------------
+[009]   # Kurt's House
+Name = Kurt's House
+MapPosition = 0,15,9
+#-------------------------------
+[010]   # Goldenrod City
+Name = Goldenrod City
+Outdoor = true
+ShowArea = true
+MapPosition = 0,5,8
+#-------------------------------
+[011]   # Pokécom Center
+Name = Pokécom Center
+HealingSpot = 10,16,28
+MapPosition = 0,5,8
+#-------------------------------
+[012]   # Gym Example
+Name = Gym Example
+MapPosition = 0,5,8
+#-------------------------------
+[013]   # Pokémon Institute
+Name = Pokémon Institute
+MapPosition = 0,5,8
+#-------------------------------
+[014]   # Underground Path
+Name = Underground Path
+Bicycle = true
+MapPosition = 1,12,6
+#-------------------------------
+[015]   # Underground North Entrance
+Name = Underground North Entrance
+Bicycle = true
+MapPosition = 1,12,6
+#-------------------------------
+[016]   # Underground South Entrance
+Name = Underground South Entrance
+Bicycle = true
+MapPosition = 1,12,6
+#-------------------------------
+[017]   # Game Corner
+Name = Game Corner
+MapPosition = 0,5,8
+#-------------------------------
+[018]   # Goldenrod Dept. 1F
+Name = Goldenrod Dept. 1F
+MapPosition = 0,5,8
+#-------------------------------
+[019]   # Goldenrod Dept. 2F
+Name = Goldenrod Dept. 2F
+MapPosition = 0,5,8
+#-------------------------------
+[020]   # Goldenrod Dept. 3F
+Name = Goldenrod Dept. 3F
+MapPosition = 0,5,8
+#-------------------------------
+[021]   # Goldenrod Dept. 4F
+Name = Goldenrod Dept. 4F
+MapPosition = 0,5,8
+#-------------------------------
+[022]   # Goldenrod Dept. 5F
+Name = Goldenrod Dept. 5F
+MapPosition = 0,5,8
+#-------------------------------
+[023]   # Goldenrod Dept. 6F
+Name = Goldenrod Dept. 6F
+MapPosition = 0,5,8
+#-------------------------------
+[024]   # Goldenrod Dept. Elevator
+Name = Goldenrod Dept. Elevator
+MapPosition = 0,5,8
+#-------------------------------
+[025]   # Bike Shop
+Name = Bike Shop
+MapPosition = 0,5,8
+#-------------------------------
+[026]   # Goldenrod Station
+Name = Goldenrod Station
+MapPosition = 0,5,8
+#-------------------------------
+[027]   # Radio Tower
+Name = Radio Tower
+MapPosition = 0,5,8
+#-------------------------------
+[028]   # Radio Tower 2F
+Name = Radio Tower 2F
+MapPosition = 0,5,8
+#-------------------------------
+[029]   # Ilex Forest
+Name = Ilex Forest
+Outdoor = true
+ShowArea = true
+MapPosition = 0,5,12
+Environment = Forest
+Flags = MossRock
+#-------------------------------
+[030]   # Ilex Forest South Ent.
+Name = Ilex Forest South Ent.
+Bicycle = true
+MapPosition = 0,5,12
+#-------------------------------
+[031]   # Ilex Forest North Ent.
+Name = Ilex Forest North Ent.
+Bicycle = true
+MapPosition = 0,5,12
+#-------------------------------
+[032]   # Mahogany Town
+Name = Mahogany Town
+Outdoor = true
+ShowArea = true
+MapPosition = 0,12,2
+#-------------------------------
+[033]   # Mahogany Poké Center
+Name = Mahogany Poké Center
+HealingSpot = 32,17,12
+MapPosition = 0,12,2
+#-------------------------------
+[034]   # Mahogany Mart
+Name = Mahogany Mart
+MapPosition = 0,12,2
+#-------------------------------
+[035]   # Mahogany Fan Club
+Name = Mahogany Fan Club
+MapPosition = 0,12,2
+#-------------------------------
+[036]   # Pokémon Day Care
+Name = Pokémon Day Care
+MapPosition = 0,12,2
+#-------------------------------
+[037]   # National Park
+Name = National Park
+Outdoor = true
+ShowArea = true
+MapPosition = 0,5,4
+Flags = BugContest
+#-------------------------------
+[038]   # Park Entrance
+Name = Park Entrance
+Bicycle = true
+MapPosition = 0,5,4
+Flags = BugContestReception
+#-------------------------------
+[039]   # Park Pavilion
+Name = Park Pavilion
+Bicycle = true
+MapPosition = 0,5,4
+Flags = BugContestReception
+#-------------------------------
+[040]   # Route 30
+Name = Route 30
+Outdoor = true
+ShowArea = true
+MapPosition = 0,11,7
+#-------------------------------
+[041]   # Ice Path
+Name = Ice Path
+ShowArea = true
+Bicycle = true
+MapPosition = 0,15,1
+Environment = Cave
+Flags = IceRock
+#-------------------------------
+[042]   # Route 31
+Name = Route 31
+Outdoor = true
+ShowArea = true
+MapPosition = 0,11,4
+#-------------------------------
+[043]   # Union Cave
+Name = Union Cave
+ShowArea = true
+Bicycle = true
+MapPosition = 0,9,12
+Environment = Cave
+#-------------------------------
+[044]   # Union Cave
+Name = Union Cave
+ShowArea = true
+Bicycle = true
+MapPosition = 0,9,12
+Environment = Cave
+#-------------------------------
+[045]   # Dungeon
+Name = Dungeon
+ShowArea = true
+Bicycle = true
+MapPosition = 0,9,12
+Dungeon = true
+Environment = Cave
+#-------------------------------
+[046]   # Route 28
+Name = Route 28
+Outdoor = true
+ShowArea = true
+MapPosition = 1,1,5
+WildBattleBGM = Battle - Kanto Wild
+TrainerBattleBGM = Battle - Kanto Trainer
+DiveMap = 47
+#-------------------------------
+[047]   # Underwater
+Name = Underwater
+MapPosition = 1,1,5
+Environment = Underwater
+#-------------------------------
+[048]   # Verd Falls
+Name = Verd Falls
+ShowArea = true
+Bicycle = true
+MapPosition = 1,1,5
+Environment = Cave
+#-------------------------------
+[049]   # Indigo Plateau Entrance
+Name = Indigo Plateau Entrance
+Bicycle = true
+MapPosition = 1,2,8
+#-------------------------------
+[050]   # Indigo Plateau
+Name = Indigo Plateau
+Outdoor = true
+ShowArea = true
+MapPosition = 1,2,1
+WildBattleBGM = Battle - Kanto Wild
+TrainerBattleBGM = Battle - Kanto Trainer
+#-------------------------------
+[051]   # Pokémon League
+Name = Pokémon League
+HealingSpot = 50,13,6
+MapPosition = 1,2,1
+#-------------------------------
+[052]   # Champion's Room
+Name = Champion's Room
+MapPosition = 1,2,1
+#-------------------------------
+[053]   # Hall of Fame
+Name = Hall of Fame
+MapPosition = 1,2,1
+#-------------------------------
+[054]   # Battle Frontier
+Name = Battle Frontier
+Outdoor = true
+ShowArea = true
+MapPosition = 0,2,4
+#-------------------------------
+[055]   # Frontier Poké Center
+Name = Frontier Poké Center
+HealingSpot = 54,23,8
+MapPosition = 0,2,4
+#-------------------------------
+[056]   # Frontier Mart
+Name = Frontier Mart
+MapPosition = 0,2,4
+#-------------------------------
+[057]   # Battle Tower
+Name = Battle Tower
+MapPosition = 0,2,4
+#-------------------------------
+[058]   # Battle Tower Arena
+Name = Battle Tower Arena
+MapPosition = 0,2,4
+#-------------------------------
+[059]   # Stadium Cup Lobby
+Name = Stadium Cup Lobby
+MapPosition = 0,2,4
+#-------------------------------
+[060]   # Battle Palace
+Name = Battle Palace
+MapPosition = 0,2,4
+#-------------------------------
+[061]   # Battle Palace Arena
+Name = Battle Palace Arena
+MapPosition = 0,2,4
+#-------------------------------
+[062]   # Battle Arena
+Name = Battle Arena
+MapPosition = 0,2,4
+#-------------------------------
+[063]   # Battle Arena Arena
+Name = Battle Arena Arena
+MapPosition = 0,2,4
+#-------------------------------
+[064]   # Battle Factory
+Name = Battle Factory
+MapPosition = 0,2,4
+#-------------------------------
+[065]   # Battle Factory Corridor
+Name = Battle Factory Corridor
+MapPosition = 0,2,4
+#-------------------------------
+[066]   # Battle Factory Arena
+Name = Battle Factory Arena
+MapPosition = 0,2,4
+#-------------------------------
+[067]   # Battle Factory Corridor 2
+Name = Battle Factory Corridor 2
+MapPosition = 0,2,4
+#-------------------------------
+[068]   # Battle Frontier Entrance
+Name = Battle Frontier Entrance
+Bicycle = true
+MapPosition = 0,2,4
+#-------------------------------
+[069]   # Saffron City
+Name = Saffron City
+Outdoor = true
+ShowArea = true
+MapPosition = 1,11,5
+WildBattleBGM = Battle - Kanto Wild
+TrainerBattleBGM = Battle - Kanto Trainer
+#-------------------------------
+[070]   # Saffron Poké Center
+Name = Saffron Poké Center
+HealingSpot = 69,11,20
+MapPosition = 1,11,5
+#-------------------------------
+[071]   # Saffron Mart
+Name = Saffron Mart
+MapPosition = 1,11,5
+#-------------------------------
+[072]   # Saffron Station
+Name = Saffron Station
+MapPosition = 1,11,5
+#-------------------------------
+[073]   # Route 24
+Name = Route 24
+Outdoor = true
+ShowArea = true
+MapPosition = 1,11,2
+WildBattleBGM = Battle - Kanto Wild
+TrainerBattleBGM = Battle - Kanto Trainer
+#-------------------------------
+[074]   # Route 24
+Name = Route 24
+Outdoor = true
+ShowArea = true
+BicycleAlways = true
+MapPosition = 1,11,2
+WildBattleBGM = Battle - Kanto Wild
+TrainerBattleBGM = Battle - Kanto Trainer
+#-------------------------------
+[075]   # Cycling Road Gate
+Name = Cycling Road Gate
+Bicycle = true
+MapPosition = 1,11,2
+#-------------------------------
+[076]   # Route 25
+Name = Route 25
+Outdoor = true
+ShowArea = true
+BicycleAlways = true
+MapPosition = 1,12,1
+WildBattleBGM = Battle - Kanto Wild
+TrainerBattleBGM = Battle - Kanto Trainer
+#-------------------------------
+[077]   # Route 26
+Name = Route 26
+Outdoor = true
+ShowArea = true
+MapPosition = 1,2,8
+WildBattleBGM = Battle - Kanto Wild
+TrainerBattleBGM = Battle - Kanto Trainer
+#-------------------------------
+[078]   # Route 26
+Name = Route 26
+Outdoor = true
+ShowArea = true
+BicycleAlways = true
+MapPosition = 1,2,8
+WildBattleBGM = Battle - Kanto Wild
+TrainerBattleBGM = Battle - Kanto Trainer
+#-------------------------------
+[079]   # Cycling Road Gate
+Name = Cycling Road Gate
+Bicycle = true
+MapPosition = 1,2,8
+#-------------------------------
+[080]   # Vermilion City
+Name = Vermilion City
+Outdoor = true
+ShowArea = true
+MapPosition = 1,11,7
+WildBattleBGM = Battle - Kanto Wild
+TrainerBattleBGM = Battle - Kanto Trainer
+#-------------------------------
+[081]   # Vermilion Poké Center
+Name = Vermilion Poké Center
+HealingSpot = 80,7,12
+MapPosition = 1,11,7
+#-------------------------------
+[082]   # Vermilion Mart
+Name = Vermilion Mart
+MapPosition = 1,11,7
+#-------------------------------
+[083]   # Oak's Pokémon Lab
+Name = Oak's Pokémon Lab
+MapPosition = 1,11,7
+#-------------------------------
+[084]   # Harbour
+Name = Harbour
+MapPosition = 1,11,7
+#-------------------------------
+[085]   # Safari Zone
+Name = Safari Zone
+Outdoor = true
+ShowArea = true
+MapPosition = 1,10,11
+WildBattleBGM = Battle - Kanto Wild
+TrainerBattleBGM = Battle - Kanto Trainer
+SafariMap = true
+#-------------------------------
+[086]   # Safari Zone Gate
+Name = Safari Zone Gate
+Bicycle = true
+MapPosition = 1,10,11
+#-------------------------------
+[087]   # Route 27
+Name = Route 27
+Outdoor = true
+ShowArea = true
+MapPosition = 1,1,9
+WildBattleBGM = Battle - Kanto Wild
+TrainerBattleBGM = Battle - Kanto Trainer
+#-------------------------------
+[088]   # Daroxy Island
+Name = Daroxy Island
+Outdoor = true
+ShowArea = true
+#-------------------------------
+[089]   # Faraday Island
+Name = Faraday Island
+Outdoor = true
+ShowArea = true

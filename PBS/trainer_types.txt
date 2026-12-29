@@ -1,0 +1,433 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[POKEMONTRAINER_Ethan]
+Name = Pokémon Trainer
+Gender = Male
+BaseMoney = 240
+#-------------------------------
+[POKEMONTRAINER_Kris]
+Name = Pokémon Trainer
+Gender = Female
+BaseMoney = 240
+#-------------------------------
+[POKEMONTRAINER_Red]
+Name = PKMN Trainer
+Gender = Male
+BaseMoney = 400
+BattleBGM = Battle - Champion
+#-------------------------------
+[RIVAL1]
+Name = Rival
+Gender = Male
+BaseMoney = 60
+IntroBGM = Look Rival
+BattleBGM = Battle - Rival
+#-------------------------------
+[RIVAL2]
+Name = Rival
+Gender = Male
+BaseMoney = 100
+IntroBGM = Look Rival
+BattleBGM = Battle - Rival
+#-------------------------------
+[PROFESSOR]
+Name = PKMN Prof.
+Gender = Male
+BaseMoney = 400
+#-------------------------------
+[BEAUTY]
+Name = Beauty
+Gender = Female
+BaseMoney = 88
+IntroBGM = Look Beauty
+#-------------------------------
+[BIKER]
+Name = Biker
+Gender = Male
+BaseMoney = 32
+IntroBGM = Look Hiker
+#-------------------------------
+[BIRDKEEPER]
+Name = Bird Keeper
+Gender = Male
+BaseMoney = 24
+IntroBGM = Look Youngster
+#-------------------------------
+[BLACKBELT]
+Name = Blackbelt
+Gender = Male
+BaseMoney = 24
+IntroBGM = Look Hiker
+#-------------------------------
+[BOARDER]
+Name = Boarder
+Gender = Male
+BaseMoney = 72
+IntroBGM = Look Hiker
+#-------------------------------
+[BUGCATCHER]
+Name = Bug Catcher
+Gender = Male
+BaseMoney = 16
+IntroBGM = Look Youngster
+#-------------------------------
+[BURGLAR]
+Name = Burglar
+Gender = Male
+BaseMoney = 88
+IntroBGM = Look Pokemaniac
+#-------------------------------
+[CAMPER]
+Name = Camper
+Gender = Male
+BaseMoney = 20
+IntroBGM = Look Youngster
+#-------------------------------
+[COOLTRAINER_M]
+Name = Cooltrainer
+Gender = Male
+BaseMoney = 48
+IntroBGM = Look Hiker
+#-------------------------------
+[COOLTRAINER_F]
+Name = Cooltrainer
+Gender = Female
+BaseMoney = 48
+IntroBGM = Look Beauty
+#-------------------------------
+[FIREBREATHER]
+Name = Firebreather
+Gender = Male
+BaseMoney = 48
+IntroBGM = Look Hiker
+#-------------------------------
+[FISHERMAN]
+Name = Fisher
+Gender = Male
+BaseMoney = 40
+IntroBGM = Look Hiker
+#-------------------------------
+[GENTLEMAN]
+Name = Gentleman
+Gender = Male
+BaseMoney = 72
+IntroBGM = Look Hiker
+#-------------------------------
+[GUITARIST]
+Name = Guitarist
+Gender = Male
+BaseMoney = 32
+IntroBGM = Look Hiker
+#-------------------------------
+[HIKER]
+Name = Hiker
+Gender = Male
+BaseMoney = 32
+IntroBGM = Look Hiker
+#-------------------------------
+[JUGGLER]
+Name = Juggler
+Gender = Male
+BaseMoney = 40
+IntroBGM = Look Pokemaniac
+#-------------------------------
+[KIMONOGIRL]
+Name = Kimono Girl
+Gender = Female
+BaseMoney = 72
+IntroBGM = Look Kimono Girl
+#-------------------------------
+[LASS]
+Name = Lass
+Gender = Female
+BaseMoney = 24
+IntroBGM = Look Lass
+#-------------------------------
+[MEDIUM]
+Name = Medium
+Gender = Female
+BaseMoney = 40
+IntroBGM = Look Sage
+#-------------------------------
+[MYSTICALMAN]
+Name = Mysticalman
+Gender = Male
+BaseMoney = 100
+IntroBGM = Look Mystical Man
+#-------------------------------
+[OFFICER]
+Name = Officer
+Gender = Male
+BaseMoney = 40
+IntroBGM = Look Hiker
+#-------------------------------
+[PICNICKER]
+Name = Picnicker
+Gender = Female
+BaseMoney = 20
+IntroBGM = Look Lass
+#-------------------------------
+[POKEFAN_M]
+Name = Pokéfan
+Gender = Male
+BaseMoney = 80
+IntroBGM = Look Hiker
+#-------------------------------
+[POKEFAN_F]
+Name = Pokéfan
+Gender = Female
+BaseMoney = 80
+IntroBGM = Look Beauty
+#-------------------------------
+[POKEMANIAC]
+Name = Pokémaniac
+Gender = Male
+BaseMoney = 60
+IntroBGM = Look Pokemaniac
+#-------------------------------
+[PSYCHIC]
+Name = Psychic
+Gender = Male
+BaseMoney = 32
+IntroBGM = Look Youngster
+#-------------------------------
+[SAGE]
+Name = Sage
+Gender = Male
+BaseMoney = 32
+IntroBGM = Look Sage
+#-------------------------------
+[SAILOR]
+Name = Sailor
+Gender = Male
+BaseMoney = 40
+IntroBGM = Look Hiker
+#-------------------------------
+[SCHOOLBOY]
+Name = Schoolboy
+Gender = Male
+BaseMoney = 32
+IntroBGM = Look Youngster
+#-------------------------------
+[SCIENTIST]
+Name = Scientist
+Gender = Male
+BaseMoney = 48
+IntroBGM = Look Rocket
+#-------------------------------
+[SKIER]
+Name = Skier
+Gender = Female
+BaseMoney = 72
+IntroBGM = Look Beauty
+#-------------------------------
+[SUPERNERD]
+Name = Super Nerd
+Gender = Male
+BaseMoney = 32
+IntroBGM = Look Pokemaniac
+#-------------------------------
+[SWIMMER_M]
+Name = Swimmer♂
+Gender = Male
+BaseMoney = 8
+IntroBGM = Look Hiker
+#-------------------------------
+[SWIMMER_F]
+Name = Swimmer♀
+Gender = Female
+BaseMoney = 20
+IntroBGM = Look Beauty
+#-------------------------------
+[TEACHER]
+Name = Teacher
+Gender = Female
+BaseMoney = 72
+IntroBGM = Look Beauty
+#-------------------------------
+[TWINS]
+Name = Twins
+Gender = Female
+BaseMoney = 20
+IntroBGM = Look Lass
+#-------------------------------
+[YOUNGSTER]
+Name = Youngster
+Gender = Male
+BaseMoney = 16
+IntroBGM = Look Youngster
+#-------------------------------
+[ROCKETGRUNT_M]
+Name = Rocket
+Gender = Male
+BaseMoney = 40
+IntroBGM = Look Rocket
+BattleBGM = Battle - Rocket
+#-------------------------------
+[ROCKETGRUNT_F]
+Name = Rocket
+Gender = Female
+BaseMoney = 40
+IntroBGM = Look Rocket
+BattleBGM = Battle - Rocket
+#-------------------------------
+[ROCKETEXEC_M]
+Name = Executive
+Gender = Male
+BaseMoney = 72
+IntroBGM = Look Rocket
+BattleBGM = Battle - Rocket
+#-------------------------------
+[ROCKETEXEC_F]
+Name = Executive
+Gender = Female
+BaseMoney = 72
+IntroBGM = Look Rocket
+BattleBGM = Battle - Rocket
+#-------------------------------
+[LEADER_Falkner]
+Name = Leader
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle - Johto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[LEADER_Bugsy]
+Name = Leader
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle - Johto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[LEADER_Whitney]
+Name = Leader
+Gender = Female
+BaseMoney = 100
+BattleBGM = Battle - Johto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[LEADER_Morty]
+Name = Leader
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle - Johto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[LEADER_Chuck]
+Name = Leader
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle - Johto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[LEADER_Jasmine]
+Name = Leader
+Gender = Female
+BaseMoney = 100
+BattleBGM = Battle - Johto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[LEADER_Pryce]
+Name = Leader
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle - Johto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[LEADER_Clair]
+Name = Leader
+Gender = Female
+BaseMoney = 100
+BattleBGM = Battle - Johto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[LEADER_Brock]
+Name = Leader
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle - Kanto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[LEADER_Misty]
+Name = Leader
+Gender = Female
+BaseMoney = 100
+BattleBGM = Battle - Kanto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[LEADER_LtSurge]
+Name = Leader
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle - Kanto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[LEADER_Erika]
+Name = Leader
+Gender = Female
+BaseMoney = 100
+BattleBGM = Battle - Kanto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[LEADER_Janine]
+Name = Leader
+Gender = Female
+BaseMoney = 100
+BattleBGM = Battle - Kanto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[LEADER_Sabrina]
+Name = Leader
+Gender = Female
+BaseMoney = 100
+BattleBGM = Battle - Kanto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[LEADER_Blaine]
+Name = Leader
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle - Kanto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[LEADER_Blue]
+Name = Leader
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle - Kanto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[ELITEFOUR_Will]
+Name = Elite Four
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle - Kanto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[ELITEFOUR_Koga]
+Name = Elite Four
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle - Kanto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[ELITEFOUR_Bruno]
+Name = Elite Four
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle - Kanto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[ELITEFOUR_Karen]
+Name = Elite Four
+Gender = Female
+BaseMoney = 100
+BattleBGM = Battle - Kanto Gym Leader
+VictoryBGM = Victory - Gym Leader
+#-------------------------------
+[CHAMPION_Lance]
+Name = Champion
+Gender = Male
+BaseMoney = 100
+BattleBGM = Battle - Champion
+VictoryBGM = Victory - Gym Leader

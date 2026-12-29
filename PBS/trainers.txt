@@ -1,0 +1,166 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[LEADER_Falkner,Falkner]
+LoseText = Challenge me again! My birds!
+Pokemon = PIDGEY,7
+    Moves = TACKLE,MUDSLAP
+Pokemon = PIDGEOTTO,9
+    Moves = TACKLE,MUDSLAP,GUST
+#-------------------------------
+[CHAMPION_Lance,Lance]
+LoseText = ...It's over. But it's an odd feeling.
+Pokemon = GYARADOS,44
+    Moves = FLAIL,RAINDANCE,SURF,HYPERBEAM
+Pokemon = DRAGONITE,47
+    Moves = THUNDERWAVE,TWISTER,THUNDER,HYPERBEAM
+Pokemon = DRAGONITE,47
+    Moves = THUNDERWAVE,TWISTER,BLIZZARD,HYPERBEAM
+Pokemon = AERODACTYL,46
+    Moves = WINGATTACK,ANCIENTPOWER,ROCKSLIDE,HYPERBEAM
+Pokemon = CHARIZARD,46
+    Moves = FLAMETHROWER,WINGATTACK,SLASH,HYPERBEAM
+Pokemon = DRAGONITE,50
+    Moves = FIREBLAST,SAFEGUARD,OUTRAGE,HYPERBEAM
+#-------------------------------
+[RIVAL1,Silver]
+LoseText = Humph. Are you happy you won?
+Pokemon = CHIKORITA,5
+#-------------------------------
+[RIVAL1,Silver,1]
+LoseText = Humph. Are you happy you won?
+Pokemon = CYNDAQUIL,5
+#-------------------------------
+[RIVAL1,Silver,2]
+LoseText = Humph. Are you happy you won?
+Pokemon = TOTODILE,5
+#-------------------------------
+[RIVAL2,Silver]
+LoseText = ...OK--I lost...
+Pokemon = SNEASEL,45
+    Moves = QUICKATTACK,SCREECH,FEINTATTACK,FURYCUTTER
+Pokemon = CROBAT,48
+    Moves = TOXIC,BITE,CONFUSERAY,WINGATTACK
+Pokemon = MAGNETON,45
+    Moves = THUNDER,SONICBOOM,THUNDERWAVE,SWIFT
+Pokemon = GENGAR,46
+    Moves = MEANLOOK,CURSE,SHADOWBALL,CONFUSERAY
+Pokemon = ALAKAZAM,46
+    Moves = RECOVER,FUTURESIGHT,PSYCHIC,REFLECT
+Pokemon = MEGANIUM,50
+    Moves = GIGADRAIN,BODYSLAM,LIGHTSCREEN,SAFEGUARD
+#-------------------------------
+[RIVAL2,Silver,1]
+LoseText = ...OK--I lost...
+Pokemon = SNEASEL,45
+    Moves = QUICKATTACK,SCREECH,FEINTATTACK,FURYCUTTER
+Pokemon = CROBAT,48
+    Moves = TOXIC,BITE,CONFUSERAY,WINGATTACK
+Pokemon = MAGNETON,45
+    Moves = THUNDER,SONICBOOM,THUNDERWAVE,SWIFT
+Pokemon = GENGAR,46
+    Moves = MEANLOOK,CURSE,SHADOWBALL,CONFUSERAY
+Pokemon = ALAKAZAM,46
+    Moves = RECOVER,FUTURESIGHT,PSYCHIC,REFLECT
+Pokemon = TYPHLOSION,50
+    Moves = SMOKESCREEN,QUICKATTACK,FIREBLAST,SWIFT
+#-------------------------------
+[RIVAL2,Silver,2]
+LoseText = ...OK--I lost...
+Pokemon = SNEASEL,45
+    Moves = QUICKATTACK,SCREECH,FEINTATTACK,FURYCUTTER
+Pokemon = CROBAT,48
+    Moves = TOXIC,BITE,CONFUSERAY,WINGATTACK
+Pokemon = MAGNETON,45
+    Moves = THUNDER,SONICBOOM,THUNDERWAVE,SWIFT
+Pokemon = GENGAR,46
+    Moves = MEANLOOK,CURSE,SHADOWBALL,CONFUSERAY
+Pokemon = ALAKAZAM,46
+    Moves = RECOVER,FUTURESIGHT,PSYCHIC,REFLECT
+Pokemon = FERALIGATR,50
+    Moves = SURF,RAINDANCE,SLASH,SCREECH
+#-------------------------------
+[ROCKETGRUNT_M,Grunt]
+LoseText = Darn!
+Pokemon = KOFFING,14
+#-------------------------------
+[ROCKETGRUNT_F,Grunt]
+LoseText = Tch! I lost!
+Pokemon = ZUBAT,9
+Pokemon = EKANS,11
+#-------------------------------
+[CAMPER,Liam]
+LoseText = Gah!
+Pokemon = PIDGEY,7
+Pokemon = PIDGEY,9
+#-------------------------------
+[YOUNGSTER,Ben]
+LoseText = I don't believe it!
+Pokemon = RATTATA,10
+#-------------------------------
+[CAMPER,Jeff]
+LoseText = Lost!
+Pokemon = RATTATA,9
+Pokemon = SPEAROW,10
+#-------------------------------
+[CAMPER,Jeff,1]
+LoseText = Lost!
+Pokemon = RATICATE,20
+Pokemon = SPEAROW,20
+#-------------------------------
+[PICNICKER,Susie]
+LoseText = You're strong!
+Pokemon = HOPPIP,10
+Pokemon = NIDORANfE,10
+#-------------------------------
+[PICNICKER,Susie,1]
+LoseText = You're strong!
+Pokemon = SKIPLOOM,20
+Pokemon = NIDORINA,20
+#-------------------------------
+[HIKER,Ford]
+LoseText = Too strong!
+Pokemon = GEODUDE,10
+Pokemon = ONIX,11
+#-------------------------------
+[FISHERMAN,Andrew]
+LoseText = Losing's no fun.
+Pokemon = MAGIKARP,5
+Pokemon = GOLDEEN,10
+#-------------------------------
+[BEAUTY,Bridget]
+LoseText = Oh no!
+Pokemon = MEOWTH,14
+#-------------------------------
+[LASS,Crissy]
+LoseText = Oh!
+Pokemon = ODDISH,10
+Pokemon = PIDGEY,9
+#-------------------------------
+[TWINS,May & Sue]
+LoseText = We lost...
+Pokemon = CATERPIE,9
+Pokemon = WEEDLE,9
+#-------------------------------
+[SWIMMER_F,Ariel]
+LoseText = Too fast!
+Pokemon = CHINCHOU,20
+Pokemon = LANTURN,27
+#-------------------------------
+[SWIMMER_F,Tina]
+LoseText = Glub!
+Pokemon = STARYU,22
+Pokemon = SHELLDER,22
+#-------------------------------
+[SWIMMER_M,Samuel]
+LoseText = Glub glub!
+Pokemon = TENTACOOL,22
+Pokemon = CORSOLA,23
+#-------------------------------
+[MYSTICALMAN,Eusine]
+LoseText = I hate to admit it, but you win.
+Pokemon = DROWZEE,23
+    Moves = DREAMEATER,HYPNOSIS,DISABLE,CONFUSION
+Pokemon = HAUNTER,23
+    Moves = LICK,HYPNOSIS,MEANLOOK,CURSE
+Pokemon = ELECTRODE,25
+    Moves = SCREECH,SONICBOOM,THUNDER,ROLLOUT

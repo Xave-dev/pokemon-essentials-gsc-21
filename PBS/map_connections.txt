@@ -1,0 +1,24 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+# Route 29 (8) - New Bark Town (2)
+8,East,0,2,West,0
+# New Bark Town (2) - Route 28 (46)
+2,East,0,46,West,0
+# Goldenrod City (10) - Route 29 (8)
+10,South,20,8,North,8
+# Mahogany Town (32) - Goldenrod City (10)
+32,South,6,10,North,20
+# Mahogany Town (32) - Route 30 (40)
+32,East,0,40,West,0
+# Route 30 (40) - Route 31 (42)
+40,South,46,42,North,12
+# Route 27 (87) - Vermilion City (80)
+87,East,0,80,West,0
+# Vermilion City (80) - Route 26 (77)
+80,East,0,77,West,0
+# Route 25 (76) - Route 26 (78)
+76,South,0,78,North,0
+# Route 25 (76) - Route 24 (74)
+76,North,2,74,South,0
+# Saffron City (69) - Route 24 (73)
+69,East,0,73,West,0
