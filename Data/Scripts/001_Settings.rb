@@ -1,4 +1,9 @@
 #==============================================================================#
+#                            Pokémon Essentials GSC                            #
+#                        Version 21.1 (unique version)                         #
+#                                 By Xaveriux                                  #
+#            https://github.com/Xave-dev/pokemon-essentials-gsc-21             #
+#==============================================================================#
 #                              Pokémon Essentials                              #
 #                                 Version 21.1                                 #
 #                https://github.com/Maruno17/pokemon-essentials                #
