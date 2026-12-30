@@ -608,10 +608,16 @@ def pbChooseLanguage
   return pbShowCommands(nil, commands)
 end
 
+# Saves a screenshot in the folder Screenshots, inside the game's folder.
 def pbScreenCapture
   t = Time.now
   filestart = t.strftime("[%Y-%m-%d] %H_%M_%S.%L")
-  capturefile = RTP.getSaveFileName(sprintf("%s.png", filestart))
+  begin
+    Dir.mkdir("Screenshots") if !File.directory?("Screenshots")
+    capturefile = sprintf("Screenshots/%s.png", filestart)
+  rescue SystemCallError   # The game's folder can't be written to
+    capturefile = RTP.getSaveFileName(sprintf("%s.png", filestart))
+  end
   Graphics.screenshot(capturefile)
   pbSEPlay("Pkmn exp full") if FileTest.audio_exist?("Audio/SE/Pkmn exp full")
 end
