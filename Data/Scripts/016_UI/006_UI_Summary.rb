@@ -26,7 +26,7 @@ class PokemonSummary_Scene
     @sprites["pokeicon"] = PokemonIconSprite.new(@pokemon, @viewport)
     @sprites["pokeicon"].setOffset(PictureOrigin::TOP_LEFT)
     @sprites["pokeicon"].x       = 16
-    @sprites["pokeicon"].y       = 10
+    @sprites["pokeicon"].y       = 4
     @sprites["pokeicon"].z       = 2
     @sprites["pokeicon"].visible = false
     @sprites["messagebox"] = Window_AdvancedTextPokemon.new("")
@@ -285,8 +285,10 @@ class PokemonSummary_Scene
     moves = @pokemon.moves.first(Pokemon::MAX_MOVES)
     moves += Array.new(Pokemon::MAX_MOVES - moves.length)
     moves.push(move_to_learn) if move_to_learn
+    # Spread the moves over the whole box
+    first_y, spacing = (move_to_learn) ? [3, 1.25] : [3.25, 1.5]
     moves.each_with_index do |move, i|
-      tile_y = 3 + i + ((move_to_learn) ? 0 : 0.5)
+      tile_y = first_y + (i * spacing)
       textpos.push(["→", 1, tile_y]) if i == index
       textpos.push(["↓", 1, tile_y]) if i == swap_index && i != index
       textpos.push([(move) ? pbCropText(overlay, move.name, 180) : "-", 2, tile_y, :left,
